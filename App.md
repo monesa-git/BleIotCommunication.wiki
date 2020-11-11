@@ -29,16 +29,27 @@ if the user says no app will close itself.
 - If the location is not "On", the app will ask the user to turn on Location,
 if the user says no app will close itself.
 
+The below screenshot shows the smart bulb which is in the advertising state which means that it is not connected with any device.
+
+
+<img src="https://github.com/monesa-git/BleIotCommunication/blob/master/Images/advertising.jpeg" width="200" height="395"><be>
+
 ### Scanning
 Once the app is opened the app starts searching for the indicated UUID and connects to the BLE device. If there is no device found then it stops after 20 seconds. Once the device is connected
 > * The user is able to view the temperature.
 > * The user can switch on/off the bulb
 > * The user can enable or disable the beep sound
 
+
+
+<img src="https://github.com/monesa-git/RideChatApp/blob/master/Images/Login%20Screen.jpeg" width="200" height="395"><br>
+
 ### Data Design
 BluetoothGhatt is used for communication. Once the services are discovered the characteristic of the services are read. 
 For temperature as it constantly changes, notify characteristics has been used.
 For read and write, readCharacteristic and writeCharacteristic functions have been used respectively.
+
+<img src="https://github.com/monesa-git/RideChatApp/blob/master/Images/Login%20Screen.jpeg" width="200" height="395"><br>
 
 > * onConnectionStateChange
 > * onServicesDiscovered
@@ -47,3 +58,5 @@ For read and write, readCharacteristic and writeCharacteristic functions have be
 > * onCharacteristicWrite
 
 The above methods are overridden from BluetoothGhatt and are used for implementation.
+
+<img src="https://github.com/monesa-git/RideChatApp/blob/master/Images/Login%20Screen.jpeg" width="200" height="395"><br>
