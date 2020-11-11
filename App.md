@@ -3,7 +3,7 @@ The main aim of the app is to control a smart bulb. App uses BlueTooth to connec
 and play an embedded sound from the bulb.
 
 The app requires Bluetooth permission in order to send/receive data to/from the bulb.<br>
-### required permissions 
+### Required permissions 
 ```
 <uses-permission android:name="android.permission.BLUETOOTH"/>
 <uses-permission android:name="android.permission.BLUETOOTH_ADMIN"/>
