@@ -31,8 +31,7 @@ if the user says no app will close itself.
 
 The below screenshot shows the smart bulb which is in the advertising state which means that it is not connected with any device.
 
-
-<img src="https://github.com/monesa-git/BleIotCommunication/blob/master/Images/advertising.jpeg" width="200" height="395"><be>
+<img src="https://github.com/monesa-git/BleIotCommunication/blob/master/Images/advertising.jpeg" width="200" height="395"><br>
 
 ### Scanning
 Once the app is opened the app starts searching for the indicated UUID and connects to the BLE device. If there is no device found then it stops after 20 seconds. Once the device is connected
@@ -40,16 +39,18 @@ Once the app is opened the app starts searching for the indicated UUID and conne
 > * The user can switch on/off the bulb
 > * The user can enable or disable the beep sound
 
+The below screenshot shows the smart bulb which is in the connected state which means that it is connected to the device.
 
-
-<img src="https://github.com/monesa-git/RideChatApp/blob/master/Images/Login%20Screen.jpeg" width="200" height="395"><br>
+<img src="https://github.com/monesa-git/BleIotCommunication/blob/master/Images/connected.jpeg" width="200" height="395"><br>
 
 ### Data Design
 BluetoothGhatt is used for communication. Once the services are discovered the characteristic of the services are read. 
 For temperature as it constantly changes, notify characteristics has been used.
 For read and write, readCharacteristic and writeCharacteristic functions have been used respectively.
 
-<img src="https://github.com/monesa-git/RideChatApp/blob/master/Images/Login%20Screen.jpeg" width="200" height="395"><br>
+The below screenshot shows the loading screen when the app is trying to find the smartbulb.
+
+<img src="https://github.com/monesa-git/BleIotCommunication/blob/master/Images/scanning.jpeg" width="200" height="395"><br>
 
 > * onConnectionStateChange
 > * onServicesDiscovered
@@ -59,4 +60,6 @@ For read and write, readCharacteristic and writeCharacteristic functions have be
 
 The above methods are overridden from BluetoothGhatt and are used for implementation.
 
-<img src="https://github.com/monesa-git/RideChatApp/blob/master/Images/Login%20Screen.jpeg" width="200" height="395"><br>
+The below screenshot shows the app is now connected and receives constant notification from the smartbulb ble and the user can control the other app.
+
+<img src="https://github.com/monesa-git/BleIotCommunication/blob/master/Images/info.jpeg" width="200" height="395"><br>
