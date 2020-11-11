@@ -1,3 +1,5 @@
+##Smart Bulb Controller
+
 The main aim of the app is to control a smart bulb. App uses BlueTooth to connect with smart bulb and
 <br>help to control functions like Bulb on/off, the temperature reading (blub has a temperature sensor),<br>
 and play an embedded sound from the bulb.
@@ -28,4 +30,20 @@ if the user says no app will close itself.
 if the user says no app will close itself.
 
 ### Scanning
-After completing the checks the App will search for BLE devices. App already has UUID of Bulb hence it will only scan for Smart bulb.
+Once the app is opened the app starts searching for the indicated UUID and connects to the BLE device. If there is no device found then it stops after 20 seconds. Once the device is connected
+> * The user is able to view the temperature.
+> * The user can switch on/off the bulb
+> * The user can enable or disable the beep sound
+
+### Data Design
+BluetoothGhatt is used for communication. Once the services are discovered the characteristic of the services are read. 
+For temperature as it constantly changes, notify characteristics has been used.
+For read and write, readCharacteristic and writeCharacteristic functions have been used respectively.
+
+> * onConnectionStateChange
+> * onServicesDiscovered
+> * onCharacteristicRead
+> * onCharacteristicChanged
+> * onCharacteristicWrite
+
+The above methods are overridden from BluetoothGhatt and are used for implementation.
